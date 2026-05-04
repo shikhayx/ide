@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Accessibility for All</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+}
+
+/* Navbar */
+.navbar {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 70%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+🧑‍🦽 Accessibility for Everyone
+</div>
+
+<!-- Problem Section -->
+<div class="section">
+<h1>Problem: Limited Accessibility</h1>
+
+<div class="card">
+<p>
+Many public places do not have ramps or lifts, making it difficult for differently abled people to access buildings.
+</p>
+</div>
+
+<div class="card">
+<p>
+Wheelchair users, elderly people, and injured individuals face daily challenges due to lack of proper infrastructure.
+</p>
+</div>
+</div>
+
+<!-- Solution Section -->
+<div class="section">
+<h1>Our Solution</h1>
+
+<div class="card">
+<p>✔ Promote accessible infrastructure</p>
+<p>✔ Report buildings without ramps/lifts</p>
+<p>✔ Raise awareness among society</p>
+</div>
+</div>
+
+<!-- Report Section -->
+<div class="section">
+<h1>Report Accessibility Issue</h1>
+
+<div class="card">
+<input type="text" id="place" placeholder="Enter Location" style="padding:10px; width:60%"><br><br>
+<textarea id="issue" placeholder="Describe the issue" style="padding:10px; width:60%"></textarea><br><br>
+<button onclick="submitReport()">Submit</button>
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+© 2026 Accessibility Project | Inclusive Future
+</div>
+
+<script>
+function submitReport() {
+    let place = document.getElementById("place").value;
+    let issue = document.getElementById("issue").value;
+
+    if(place === "" || issue === "") {
+        alert("Please fill all details");
+    } else {
+        alert("Report Submitted Successfully!");
+    }
+}
+</script>
+
+</body>
+</html>
